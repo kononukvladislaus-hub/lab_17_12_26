@@ -1,1 +1,1 @@
-WELCOME = "Hello from main"
+WELCOME = "Hello from feature and main"
